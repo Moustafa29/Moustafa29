@@ -20,14 +20,14 @@ Arabic–English RAG evaluation over a 33,476-chunk parallel corpus — measurin
 
 ### [Brain-Computer Interface for Smart Home Control](https://github.com/Moustafa29/Brain-Computer-Interface-for-Smart-Home-Control)
 
-Hands-free control of doors, windows and a fan from single-channel EEG, built for people with motor impairments.
+Hands-free control of a door, window and fan from a single-channel EEG headset, built for people with severe motor impairments. Paper under review at IJIES.
 
-- CNN-BiLSTM blink classifier at **92%** accuracy, holding **88.4%** on recording sessions it never trained on.
-- Attention and relaxation level classified at **92%** and **90%**.
-- An ESP32 drives the servos and fan, with a keypad lock and gas and flame alarms; Flutter app in progress.
+- A fuzzy-gated double-blink rule drives the door and window: two first-time users completed **96.4%** of 472 cued commands in live sessions, with no false activations at rest.
+- A CNN-BiLSTM reaches **88.4%** on recording sessions it never trained on but trails the headset's own threshold rule (**93.0%**), so it is benchmarked, not used for control.
+- An ESP32 drives the servos and fan, with a keypad lock and gas and flame alarms; with a flame at the sensor it refused all **21** commands. Flutter app in progress.
 
 ### [Sales Forecasting and Demand Prediction](https://github.com/Moustafa29/Sales-forecasting-and-demand-prediction)
 
 Weekly sales forecasting across 45 Walmart stores — XGBoost at **$84K MAE**, plus a stacked-ensemble meta-model for demand classification at **97% accuracy**. Feature engineering over seasonality, holidays, lagged sales and economic indicators; deployed as a Streamlit app in Docker.
 
-**Stack:** Python · SQL · PyTorch · TensorFlow · Hugging Face Transformers · FAISS · Elasticsearch · OpenCV · scikit-learn · XGBoost · pandas · NumPy · Django · Docker · Kubernetes · Streamlit
+**Stack:** Python · SQL · C++ · PyTorch · TensorFlow · Hugging Face Transformers · YOLOv8 · OpenCV · ONNX · TensorRT · FAISS · scikit-learn · XGBoost · pandas · NumPy · Docker · Streamlit · Git · Linux
