@@ -23,7 +23,7 @@ Arabic–English RAG evaluation over a 33,476-chunk parallel corpus — measurin
 Hands-free control of a door, window and fan from a single-channel EEG headset, built for people with severe motor impairments. Paper under review at IJIES.
 
 - A fuzzy-gated double-blink rule drives the door and window: two first-time users completed **96.4%** of 472 cued commands in live sessions, with no false activations at rest.
-- CNN-BiLSTM blink classifier at **88.4%** accuracy on recording sessions it never saw in training (session-grouped cross-validation, 36 sessions).
+- CNN-BiLSTM blink classifier at **88.4%** cross-session accuracy (session-grouped cross-validation over 36 sessions).
 - ESP32 controller for the servos and fan, with a keypad lock and gas and flame alarms; a safety interlock blocks every command while a flame is detected (**21/21** refused in a logged test).
 - Flutter app in progress.
 
